@@ -21,6 +21,7 @@ class Wizard < GameCharacter
   end
  
   def takeHit(damage)
+    @health =0
     false
   end
  
@@ -39,7 +40,7 @@ class Warrior < GameCharacter
     absorbed = damage - @shield
     absorbed = 0 if absorbed < 0
     @health -= absorbed
-    @health >= 0
+    @health > 0
   end
 end
  
